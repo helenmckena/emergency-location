@@ -46,6 +46,8 @@ main_app.add_middleware(
         "https://www.emergency-location.com",
         "https://emergency-geolocation.com",
         "https://www.emergency-geolocation.com",
+        "https://emergency-geo.com",
+        "https://www.emergency-geo.com",
         "capacitor://localhost",  # iOS — Capacitor
         "http://localhost",  # Android — Capacitor
         "https://localhost",  # HTTPS-schema in Capacitor
