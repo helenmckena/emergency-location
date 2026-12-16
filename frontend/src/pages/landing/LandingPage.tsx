@@ -6,6 +6,8 @@ import { Footer } from '../../components/layout/Footer';
 import { PinIcon } from '../../components/ui/icons';
 import { useLocale } from '../../app/providers/LocaleContext';
 import { landingContent } from '../../i18n/landing';
+import { SiteSections } from './SiteSections';
+import './site-sections.css';
 
 function LineIcon({ children }: { children: ReactNode }) {
   return (
@@ -154,6 +156,8 @@ export function LandingPage() {
             </table>
           </div>
         </section>
+
+        <SiteSections />
       </main>
 
       <Footer />
