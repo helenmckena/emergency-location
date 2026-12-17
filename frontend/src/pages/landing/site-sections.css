@@ -238,3 +238,73 @@ html {
 .sx-insta:hover {
   background: #fbd3d8;
 }
+
+.sg-back {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: #475569;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.sg-title {
+  font-size: clamp(30px, 4.4vw, 48px);
+}
+
+.sg-pain {
+  max-width: 720px;
+}
+
+.sg-steps {
+  display: grid;
+  gap: 12px;
+  max-width: 720px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 18px;
+  color: #0f172a;
+}
+
+.sg-steps li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.sg-steps__n {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #d92d20;
+  color: #fff;
+  font-weight: 800;
+}
+
+.sg-cta {
+  padding: 28px;
+}
+
+.sg-note {
+  margin: 16px 0 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.sg-others {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.sx-segment-link {
+  display: inline-block;
+  margin-top: 14px;
+  color: #b3202f;
+  font-weight: 700;
+  text-decoration: none;
+}

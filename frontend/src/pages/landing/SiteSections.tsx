@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+import { SEGMENT_SLUGS, segmentCommon } from '../../i18n/segmentPages';
 import { useLocale } from '../../app/providers/LocaleContext';
 import { siteContent } from '../../i18n/site';
 
@@ -38,7 +40,7 @@ export function SiteSections() {
         <p className="lp-text">{c.segments.text}</p>
 
         <ul className="lp-grid lp-grid--3 sx-segments">
-          {c.segments.items.map((item) => (
+          {c.segments.items.map((item, idx) => (
             <li key={item.tag} className="lp-card sx-segment">
               <span className="sx-tag">{item.tag}</span>
               <h3 className="lp-card__title">{item.title}</h3>
@@ -51,6 +53,12 @@ export function SiteSections() {
                   <li key={point}>{point}</li>
                 ))}
               </ul>
+              <Link
+                className="sx-segment-link"
+                to={`/for/${SEGMENT_SLUGS[idx]}`}
+              >
+                {segmentCommon[locale].open} →
+              </Link>
             </li>
           ))}
         </ul>
