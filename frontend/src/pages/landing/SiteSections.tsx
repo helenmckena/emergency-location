@@ -6,7 +6,11 @@ import { siteContent } from '../../i18n/site';
 export const INSTAGRAM_URL: string = 'https://www.instagram.com/emergency_geolocation/';
 // Ссылка на презентацию (Google Slides/Docs с доступом «все, у кого есть ссылка»).
 // Пока строка пустая, кнопка презентации не показывается.
-export const PRESENTATION_URL: string = '';
+export const PRESENTATION_URL: string =
+  'https://drive.google.com/drive/folders/1DlFQirmLyYEeRtTzqWIKOJLOr7zD061N';
+// Видео проекта (Instagram Reel).
+export const VIDEO_URL: string =
+  'https://www.instagram.com/reel/DhDPkDhIa0S/';
 
 function InstagramIcon() {
   return (
@@ -70,6 +74,16 @@ export function SiteSections() {
           <div className="sx-media">
             <h3 className="lp-card__title">{c.about.videoTitle}</h3>
             <p className="lp-card__text sx-p">{c.about.videoText}</p>
+            {VIDEO_URL && (
+              <a
+                className="lp-button"
+                href={VIDEO_URL}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {c.about.videoButton}
+              </a>
+            )}
             {INSTAGRAM_URL && (
               <a
                 className="sx-insta"

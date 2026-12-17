@@ -30,6 +30,7 @@ export interface SiteContent {
     model: string;
     videoTitle: string;
     videoText: string;
+    videoButton: string;
     presentationTitle: string;
     presentationButton: string;
   };
@@ -122,6 +123,7 @@ export const siteContent: Record<Locale, SiteContent> = {
       model: 'Подписка для диспетчерского центра: $200 в месяц, первый пилот бесплатно.',
       videoTitle: 'Видео',
       videoText: 'Видео о проекте мы выкладываем в Instagram.',
+      videoButton: 'Смотреть видео',
       presentationTitle: 'Презентация',
       presentationButton: 'Открыть презентацию',
     },
@@ -228,6 +230,7 @@ export const siteContent: Record<Locale, SiteContent> = {
       model: 'A subscription for a dispatch center: $200 a month, with the first pilot free.',
       videoTitle: 'Video',
       videoText: 'We post the project video on Instagram.',
+      videoButton: 'Watch the video',
       presentationTitle: 'Presentation',
       presentationButton: 'Open the presentation',
     },
@@ -334,6 +337,7 @@ export const siteContent: Record<Locale, SiteContent> = {
       model: 'Диспетчерлік орталыққа жазылым: айына $200, алғашқы пилот тегін.',
       videoTitle: 'Бейне',
       videoText: 'Жоба туралы бейнені Instagram-да жариялаймыз.',
+      videoButton: 'Бейнені көру',
       presentationTitle: 'Презентация',
       presentationButton: 'Презентацияны ашу',
     },
